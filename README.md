@@ -37,14 +37,14 @@
 
 ## 🚀 Проекты
 
-### 🎬 [Web Cinema](https://github.com/USERNAME/web-cinema)
+### 🎬 [Web Cinema](https://github.com/shway0-0/web-cinema)
 Каталог фильмов с трейлерами. Поиск по названию, страница фильма, просмотр трейлера.
 Данные приходят из стороннего REST API, токен хранится в `.env` и не попадает в репозиторий.
 
 `HTML5` `БЭМ` `SCSS` `Vanilla JS` `REST API`
 [Код](https://github.com/USERNAME/web-cinema) · [Демо](https://ССЫЛКА-НА-ДЕМО)
 
-### ✅ [To-Do на React](https://github.com/USERNAME/todo-react)
+### ✅ [To-Do на React](https://github.com/shway0-0/todo-react)
 Учебный проект-песочница для практики React: хуки (`useState`, `useEffect`, `useContext`, `useReducer`, `useRef`, `useMemo`, `useCallback`) и собственные хуки.
 
 `React` `Vite` `Hooks`
