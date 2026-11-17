@@ -48,7 +48,7 @@
 Учебный проект-песочница для практики React: хуки (`useState`, `useEffect`, `useContext`, `useReducer`, `useRef`, `useMemo`, `useCallback`) и собственные хуки.
 
 `React` `Vite` `Hooks`
-[Код](https://github.com/USERNAME/todo-react) · [Демо](https://ССЫЛКА-НА-ДЕМО)
+[Код](https://github.com/USERNAME/react-test-rep) · [Демо](https://ССЫЛКА-НА-ДЕМО)
 
 ---
 
