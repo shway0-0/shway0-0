@@ -44,7 +44,7 @@
 `HTML5` `БЭМ` `SCSS` `Vanilla JS` `REST API`
 [Код](https://github.com/USERNAME/web-cinema) · [Демо](https://ССЫЛКА-НА-ДЕМО)
 
-### ✅ [To-Do на React](https://github.com/shway0-0/react-test-rep)
+### ✅ [To-Do на React](https://github.com/shway0-0/react-tets-rep)
 Учебный проект-песочница для практики React: хуки (`useState`, `useEffect`, `useContext`, `useReducer`, `useRef`, `useMemo`, `useCallback`) и собственные хуки.
 
 `React` `Vite` `Hooks`
